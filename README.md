@@ -16,7 +16,7 @@ This project now uses a MERN architecture:
 
 1. Go to backend:
 
-```bash
+'bash
 cd backend
 ```
 
